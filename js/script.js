@@ -63,3 +63,10 @@ aprovado.addEventListener('click', function(){
 
     alert("Isso foi aprovado pelo atual Faraó")
 })
+
+var cadastro = document.querySelector('button')
+
+cadastro.addEventListener('click', function(){
+
+    alert("Desculpe mas o sistema ainda esta em andamento. 30 de feveriro ele ja deve estar totalmente no ar!")
+})
